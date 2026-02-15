@@ -28,10 +28,13 @@ The system reduces manual drafting effort, improves response time, and ensures c
 - Tailwind CSS  
 
 ### Backend
+### Backend
 - Node.js  
 - Express.js  
 - MongoDB  
-- Passport.js (Authentication)
+- Passport.js (Authentication)  
+- WebSockets (Real-time communication)  
+- Cron Jobs (Automated scheduling)
 
 ### AI Integration
 - Generative AI APIs (LLM-based response generation)
